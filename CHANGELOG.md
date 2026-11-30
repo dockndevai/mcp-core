@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1] - 2026-11-30
+
+### Security
+- Bumped transitive `hono`/`@hono/node-server` (dev-only, via `@modelcontextprotocol/sdk`) past two moderate advisories (GHSA-qv5m-9pm6-hqp3, GHSA-jpvv-r467-5p4w, GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq, GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v) via `npm audit fix`. No direct dependency range changed; `npm audit` now reports 0 vulnerabilities.
+
+### Changed
+- Routine dependency maintenance: took in-range patch/minor bumps for `@modelcontextprotocol/sdk` (1.32.1 → 1.32.2), `@types/node` (26.6.5 → 26.6.11), and `vitest` (5.0.4 → 5.1.2). No feature or behavior changes.
+
 ## [0.2.0] - 2026-11-11
 
 ### Security

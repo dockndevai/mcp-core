@@ -1,6 +1,6 @@
 {
   "name": "@dockndevai/mcp-core",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Shared governance library for the dockndevai MCP server suite: safe-by-default security policy (capability ranking, resource allowlist / protected resources / opt-in flags, dry-run, audit), human-in-the-loop elicitation, path canonicalization, and a tool-registration helper. Includes a create-mcp-server scaffold.",
   "type": "module",
   "license": "MIT",
@@ -58,10 +58,10 @@
     "zod": ">=3.23.0"
   },
   "devDependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
-    "@types/node": "^26.5.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.0",
+    "vitest": "^5.1.2",
     "zod": "^4.6.5"
   }
 }
