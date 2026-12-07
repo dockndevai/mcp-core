@@ -8,6 +8,9 @@
 ### Changed
 - Routine dependency maintenance: took in-range patch/minor bumps for `@modelcontextprotocol/sdk` (1.32.1 → 1.32.2), `@types/node` (26.6.5 → 26.6.11), and `vitest` (5.0.4 → 5.1.2). No feature or behavior changes.
 
+### Maintenance
+- Weekly dependency/security maintenance: `npm audit fix` bumped the transitive dev-only `cross-spawn` 7.0.6 → 7.1.2, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (critical, `npm audit` now reports 0 vulnerabilities). No direct dependency changed; `npm outdated` reported nothing else in range to bump.
+
 ## [0.2.0] - 2026-11-11
 
 ### Security
