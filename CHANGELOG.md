@@ -11,6 +11,12 @@
 ### Maintenance
 - Weekly dependency/security maintenance: `npm audit fix` bumped the transitive dev-only `cross-spawn` 7.0.6 → 7.1.2, resolving GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh and GHSA-w3gc-668g-rf8f (critical, `npm audit` now reports 0 vulnerabilities). No direct dependency changed; `npm outdated` reported nothing else in range to bump.
 
+### Maintenance — 2026-12-14
+- Weekly dependency/security maintenance: bumped `@types/node` 26.6.11 -> 26.6.12 (in-range patch; no other updatable deps for this library package).
+- `npm audit` (prod/moderate+ and full/high+) reported 0 vulnerabilities before and after; no fixes needed.
+- No open Dependabot PRs; no GitHub Actions pin changes needed (already current).
+- No major-version bumps available in range; nothing left for a human on this pass.
+
 ## [0.2.0] - 2026-11-11
 
 ### Security
